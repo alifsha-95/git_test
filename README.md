@@ -1,2 +1,2 @@
 # git_test
-Hello odin"
+I am learning how to write  good commit messages!
